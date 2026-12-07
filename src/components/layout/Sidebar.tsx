@@ -31,7 +31,7 @@ export default function Sidebar() {
 
   return (
     <aside
-      className={`flex flex-col bg-slate-900 text-white transition-all duration-300 ${
+      className={`hidden flex-col bg-slate-900 text-white transition-all duration-300 md:flex print:hidden ${
         collapsed ? "w-16" : "w-64"
       } min-h-screen`}
     >

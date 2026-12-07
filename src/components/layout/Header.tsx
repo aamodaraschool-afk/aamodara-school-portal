@@ -1,9 +1,11 @@
 "use client";
 
 import { Search } from "lucide-react";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 
 export default function Header() {
+  const pathname = usePathname();
   const [searchQuery, setSearchQuery] = useState("");
   const today = new Date();
   const dateStr = today.toLocaleDateString("en-IN", {
@@ -13,8 +15,10 @@ export default function Header() {
     day: "numeric",
   });
 
+  if (pathname === "/dainik-aayojan") return null;
+
   return (
-    <header className="flex items-center justify-between px-6 py-3 bg-white border-b border-slate-200 shadow-sm">
+    <header className="hidden items-center justify-between px-6 py-3 bg-white border-b border-slate-200 shadow-sm md:flex print:hidden">
       <div>
         <h1 className="text-lg font-bold text-slate-800">
           Aamodara Primary School
