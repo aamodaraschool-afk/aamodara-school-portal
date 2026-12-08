@@ -1,0 +1,661 @@
+{
+  "metadata": {
+    "schoolName": "શ્રી આમોદરા પ્રાથમિક શાળા",
+    "taluka": "ધનસુરા",
+    "district": "અરવલ્લી",
+    "academicYear": "2026-27",
+    "documentType": "Patrak-C (પત્રક : C)",
+    "standard": 7,
+    "semester": 1,
+    "maxMarksPerSubject": 100,
+    "totalMaxMarks": 700,
+    "subjects": [
+      { "key": "gujarati", "label": "ગુજરાતી", "code": "GUJ" },
+      { "key": "maths", "label": "ગણિત", "code": "MAT" },
+      { "key": "hindi", "label": "હિન્દી", "code": "HI" },
+      { "key": "english", "label": "અંગ્રેજી", "code": "ENG" },
+      { "key": "science", "label": "વિજ્ઞાન", "code": "SCI" },
+      { "key": "socialScience", "label": "સામાજિક વિજ્ઞાન", "code": "SS" },
+      { "key": "sanskrit", "label": "સંસ્કૃત", "code": "SN" }
+    ]
+  },
+  "students": [
+    {
+      "rollNo": 1,
+      "name": "ઋતુરાજ વિજયસિંહ ચૌહાણ",
+      "grNumber": "2784",
+      "dob": "2014-09-17",
+      "gender": "કુમાર",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 15, "satrant": 22, "swadhyay": 16, "total": 53, "grade": "C" },
+        "maths": { "trimasik": 9, "satrant": 7, "swadhyay": 15, "total": 31, "grade": "E" },
+        "hindi": { "trimasik": 9, "satrant": 3, "swadhyay": 17, "total": 29, "grade": "E" },
+        "english": { "trimasik": 13, "satrant": 13, "swadhyay": 17, "total": 43, "grade": "D" },
+        "science": { "trimasik": 16, "satrant": 16, "swadhyay": 17, "total": 49, "grade": "D" },
+        "socialScience": { "trimasik": 13, "satrant": 18, "swadhyay": 15, "total": 46, "grade": "D" },
+        "sanskrit": { "trimasik": 11, "satrant": 26, "swadhyay": 16, "total": 53, "grade": "C" }
+      },
+      "grandTotal": 304,
+      "percentage": 43.4,
+      "overallGrade": "D",
+      "rank": 26
+    },
+    {
+      "rollNo": 2,
+      "name": "ધવલસિંહ શૈલેષસિંહ ચૌહાણ",
+      "grNumber": "2783",
+      "dob": "2015-01-05",
+      "gender": "કુમાર",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 21, "satrant": 28, "swadhyay": 17, "total": 66, "grade": "B" },
+        "maths": { "trimasik": 12, "satrant": 13, "swadhyay": 15, "total": 40, "grade": "D" },
+        "hindi": { "trimasik": 24, "satrant": 13, "swadhyay": 15, "total": 52, "grade": "C" },
+        "english": { "trimasik": 24, "satrant": 33, "swadhyay": 15, "total": 72, "grade": "B" },
+        "science": { "trimasik": 20, "satrant": 32, "swadhyay": 15, "total": 67, "grade": "B" },
+        "socialScience": { "trimasik": 14, "satrant": 26, "swadhyay": 15, "total": 55, "grade": "C" },
+        "sanskrit": { "trimasik": 32, "satrant": 24, "swadhyay": 17, "total": 73, "grade": "B" }
+      },
+      "grandTotal": 425,
+      "percentage": 60.7,
+      "overallGrade": "C",
+      "rank": 14
+    },
+    {
+      "rollNo": 3,
+      "name": "જયપાલસિંહ મહેશસિંહ ચૌહાણ",
+      "grNumber": "2786",
+      "dob": "2014-10-10",
+      "gender": "કુમાર",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 24, "satrant": 22, "swadhyay": 15, "total": 61, "grade": "C" },
+        "maths": { "trimasik": 19, "satrant": 14, "swadhyay": 14, "total": 47, "grade": "D" },
+        "hindi": { "trimasik": 23, "satrant": 12, "swadhyay": 15, "total": 50, "grade": "C" },
+        "english": { "trimasik": 18, "satrant": 27, "swadhyay": 15, "total": 60, "grade": "C" },
+        "science": { "trimasik": 19, "satrant": 17, "swadhyay": 14, "total": 50, "grade": "C" },
+        "socialScience": { "trimasik": 13, "satrant": 21, "swadhyay": 14, "total": 48, "grade": "D" },
+        "sanskrit": { "trimasik": 36, "satrant": 30, "swadhyay": 16, "total": 82, "grade": "A" }
+      },
+      "grandTotal": 398,
+      "percentage": 56.9,
+      "overallGrade": "C",
+      "rank": 20
+    },
+    {
+      "rollNo": 4,
+      "name": "મહિપાલસિંહ સુરેશસિંહ ચૌહાણ",
+      "grNumber": "2815",
+      "dob": "2015-02-07",
+      "gender": "કુમાર",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 27, "satrant": 27, "swadhyay": 15, "total": 69, "grade": "B" },
+        "maths": { "trimasik": 22, "satrant": 11, "swadhyay": 15, "total": 48, "grade": "D" },
+        "hindi": { "trimasik": 19, "satrant": 20, "swadhyay": 15, "total": 54, "grade": "C" },
+        "english": { "trimasik": 25, "satrant": 25, "swadhyay": 15, "total": 65, "grade": "B" },
+        "science": { "trimasik": 31, "satrant": 32, "swadhyay": 15, "total": 78, "grade": "B" },
+        "socialScience": { "trimasik": 17, "satrant": 30, "swadhyay": 15, "total": 62, "grade": "C" },
+        "sanskrit": { "trimasik": 35, "satrant": 30, "swadhyay": 15, "total": 80, "grade": "A" }
+      },
+      "grandTotal": 456,
+      "percentage": 65.1,
+      "overallGrade": "B",
+      "rank": 11
+    },
+    {
+      "rollNo": 5,
+      "name": "વિહાન પંકજકુમાર ચૌહાણ",
+      "grNumber": "2778",
+      "dob": "2014-06-22",
+      "gender": "કુમાર",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 30, "satrant": 28, "swadhyay": 18, "total": 76, "grade": "B" },
+        "maths": { "trimasik": 24, "satrant": 12, "swadhyay": 16, "total": 52, "grade": "C" },
+        "hindi": { "trimasik": 22, "satrant": 23, "swadhyay": 16, "total": 61, "grade": "C" },
+        "english": { "trimasik": 30, "satrant": 33, "swadhyay": 15, "total": 78, "grade": "B" },
+        "science": { "trimasik": 31, "satrant": 24, "swadhyay": 16, "total": 71, "grade": "B" },
+        "socialScience": { "trimasik": 22, "satrant": 31, "swadhyay": 16, "total": 69, "grade": "B" },
+        "sanskrit": { "trimasik": 32, "satrant": 32, "swadhyay": 16, "total": 80, "grade": "A" }
+      },
+      "grandTotal": 487,
+      "percentage": 69.6,
+      "overallGrade": "B",
+      "rank": 5
+    },
+    {
+      "rollNo": 6,
+      "name": "હિતેષસિંહ અનિલસિંહ ચૌહાણ",
+      "grNumber": "2790",
+      "dob": "2014-12-11",
+      "gender": "કુમાર",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 14, "satrant": 16, "swadhyay": 18, "total": 48, "grade": "D" },
+        "maths": { "trimasik": 16, "satrant": 17, "swadhyay": 17, "total": 50, "grade": "C" },
+        "hindi": { "trimasik": 6, "satrant": 8, "swadhyay": 17, "total": 31, "grade": "E" },
+        "english": { "trimasik": 8, "satrant": 30, "swadhyay": 17, "total": 55, "grade": "C" },
+        "science": { "trimasik": 14, "satrant": 11, "swadhyay": 17, "total": 42, "grade": "D" },
+        "socialScience": { "trimasik": 13, "satrant": 9, "swadhyay": 15, "total": 37, "grade": "D" },
+        "sanskrit": { "trimasik": 20, "satrant": 22, "swadhyay": 15, "total": 57, "grade": "C" }
+      },
+      "grandTotal": 320,
+      "percentage": 45.7,
+      "overallGrade": "D",
+      "rank": 25
+    },
+    {
+      "rollNo": 7,
+      "name": "અરુણ નરેશસિંહ પરમાર",
+      "grNumber": "2779",
+      "dob": "2014-07-22",
+      "gender": "કુમાર",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 21, "satrant": 23, "swadhyay": 14, "total": 58, "grade": "C" },
+        "maths": { "trimasik": 14, "satrant": 13, "swadhyay": 14, "total": 41, "grade": "D" },
+        "hindi": { "trimasik": 13, "satrant": 12, "swadhyay": 14, "total": 39, "grade": "D" },
+        "english": { "trimasik": 20, "satrant": 20, "swadhyay": 14, "total": 54, "grade": "C" },
+        "science": { "trimasik": 23, "satrant": 20, "swadhyay": 14, "total": 57, "grade": "C" },
+        "socialScience": { "trimasik": 14, "satrant": 14, "swadhyay": 14, "total": 42, "grade": "D" },
+        "sanskrit": { "trimasik": 12, "satrant": 26, "swadhyay": 14, "total": 52, "grade": "C" }
+      },
+      "grandTotal": 343,
+      "percentage": 49.0,
+      "overallGrade": "D",
+      "rank": 22
+    },
+    {
+      "rollNo": 8,
+      "name": "વિશ્વજીત વિષ્ણુસિંહ પરમાર",
+      "grNumber": "2780",
+      "dob": "2014-10-11",
+      "gender": "કુમાર",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 25, "satrant": 30, "swadhyay": 18, "total": 73, "grade": "B" },
+        "maths": { "trimasik": 18, "satrant": 19, "swadhyay": 17, "total": 54, "grade": "C" },
+        "hindi": { "trimasik": 19, "satrant": 18, "swadhyay": 17, "total": 54, "grade": "C" },
+        "english": { "trimasik": 29, "satrant": 32, "swadhyay": 17, "total": 78, "grade": "B" },
+        "science": { "trimasik": 26, "satrant": 32, "swadhyay": 16, "total": 74, "grade": "B" },
+        "socialScience": { "trimasik": 21, "satrant": 26, "swadhyay": 16, "total": 63, "grade": "C" },
+        "sanskrit": { "trimasik": 35, "satrant": 26, "swadhyay": 16, "total": 77, "grade": "B" }
+      },
+      "grandTotal": 473,
+      "percentage": 67.6,
+      "overallGrade": "B",
+      "rank": 9
+    },
+    {
+      "rollNo": 9,
+      "name": "અનિલ સંદિપભાઈ વાઘરી",
+      "grNumber": "3092",
+      "dob": "2015-03-24",
+      "gender": "કુમાર",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 12, "satrant": 18, "swadhyay": 14, "total": 44, "grade": "D" },
+        "maths": { "trimasik": 11, "satrant": 17, "swadhyay": 14, "total": 42, "grade": "D" },
+        "hindi": { "trimasik": 9, "satrant": 10, "swadhyay": 15, "total": 34, "grade": "E" },
+        "english": { "trimasik": 8, "satrant": 24, "swadhyay": 15, "total": 47, "grade": "D" },
+        "science": { "trimasik": 14, "satrant": 5, "swadhyay": 15, "total": 34, "grade": "E" },
+        "socialScience": { "trimasik": 15, "satrant": 10, "swadhyay": 16, "total": 41, "grade": "D" },
+        "sanskrit": { "trimasik": 10, "satrant": 18, "swadhyay": 16, "total": 44, "grade": "D" }
+      },
+      "grandTotal": 286,
+      "percentage": 40.9,
+      "overallGrade": "D",
+      "rank": 27
+    },
+    {
+      "rollNo": 10,
+      "name": "આકાશ પરબતભાઈ વાઘરી",
+      "grNumber": "2846",
+      "dob": "2014-02-02",
+      "gender": "કુમાર",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 12, "satrant": 18, "swadhyay": 12, "total": 42, "grade": "D" },
+        "maths": { "trimasik": 18, "satrant": 9, "swadhyay": 12, "total": 39, "grade": "D" },
+        "hindi": { "trimasik": 10, "satrant": 8, "swadhyay": 14, "total": 32, "grade": "E" },
+        "english": { "trimasik": 11, "satrant": 17, "swadhyay": 14, "total": 42, "grade": "D" },
+        "science": { "trimasik": 16, "satrant": 8, "swadhyay": 14, "total": 38, "grade": "D" },
+        "socialScience": { "trimasik": 13, "satrant": 14, "swadhyay": 14, "total": 41, "grade": "D" },
+        "sanskrit": { "trimasik": 15, "satrant": 17, "swadhyay": 15, "total": 47, "grade": "D" }
+      },
+      "grandTotal": 281,
+      "percentage": 40.1,
+      "overallGrade": "D",
+      "rank": 28
+    },
+    {
+      "rollNo": 11,
+      "name": "યુવરાજ નરેશભાઈ વાઘરી",
+      "grNumber": "2853",
+      "dob": "2014-01-07",
+      "gender": "કુમાર",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 12, "satrant": 17, "swadhyay": 12, "total": 41, "grade": "D" },
+        "maths": { "trimasik": 9, "satrant": 6, "swadhyay": 12, "total": 27, "grade": "E" },
+        "hindi": { "trimasik": 6, "satrant": 11, "swadhyay": 13, "total": 30, "grade": "E" },
+        "english": { "trimasik": 5, "satrant": 14, "swadhyay": 14, "total": 33, "grade": "E" },
+        "science": { "trimasik": 13, "satrant": 4, "swadhyay": 14, "total": 31, "grade": "E" },
+        "socialScience": { "trimasik": 14, "satrant": 10, "swadhyay": 16, "total": 40, "grade": "D" },
+        "sanskrit": { "trimasik": 13, "satrant": 11, "swadhyay": 16, "total": 40, "grade": "D" }
+      },
+      "grandTotal": 242,
+      "percentage": 34.6,
+      "overallGrade": "E",
+      "rank": 30
+    },
+    {
+      "rollNo": 12,
+      "name": "યુવરાજ કૌશિકભાઈ વાઘેલા",
+      "grNumber": "2789",
+      "dob": "2014-10-15",
+      "gender": "કુમાર",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 20, "satrant": 24, "swadhyay": 17, "total": 61, "grade": "C" },
+        "maths": { "trimasik": 11, "satrant": 18, "swadhyay": 16, "total": 45, "grade": "D" },
+        "hindi": { "trimasik": 17, "satrant": 18, "swadhyay": 17, "total": 52, "grade": "C" },
+        "english": { "trimasik": 13, "satrant": 21, "swadhyay": 17, "total": 51, "grade": "C" },
+        "science": { "trimasik": 21, "satrant": 31, "swadhyay": 15, "total": 67, "grade": "B" },
+        "socialScience": { "trimasik": 16, "satrant": 22, "swadhyay": 15, "total": 53, "grade": "C" },
+        "sanskrit": { "trimasik": 32, "satrant": 30, "swadhyay": 15, "total": 77, "grade": "B" }
+      },
+      "grandTotal": 406,
+      "percentage": 58.0,
+      "overallGrade": "C",
+      "rank": 19
+    },
+    {
+      "rollNo": 13,
+      "name": "હરેશભાઈ સુરેશભાઈ નાયક",
+      "grNumber": "3011",
+      "dob": "2014-03-07",
+      "gender": "કુમાર",
+      "category": "અનુ.જ.જાતિ",
+      "marks": {
+        "gujarati": { "trimasik": 16, "satrant": 16, "swadhyay": 15, "total": 47, "grade": "D" },
+        "maths": { "trimasik": 14, "satrant": 2, "swadhyay": 15, "total": 31, "grade": "E" },
+        "hindi": { "trimasik": 8, "satrant": 4, "swadhyay": 15, "total": 27, "grade": "E" },
+        "english": { "trimasik": 9, "satrant": 15, "swadhyay": 14, "total": 38, "grade": "D" },
+        "science": { "trimasik": 11, "satrant": 5, "swadhyay": 14, "total": 30, "grade": "E" },
+        "socialScience": { "trimasik": 7, "satrant": 10, "swadhyay": 14, "total": 31, "grade": "E" },
+        "sanskrit": { "trimasik": 13, "satrant": 22, "swadhyay": 16, "total": 51, "grade": "C" }
+      },
+      "grandTotal": 255,
+      "percentage": 36.4,
+      "overallGrade": "D",
+      "rank": 29
+    },
+    {
+      "rollNo": 14,
+      "name": "અલપિતા રોહિતસિંહ ચૌહાણ",
+      "grNumber": "2765",
+      "dob": "2015-03-24",
+      "gender": "કન્યા",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 22, "satrant": 24, "swadhyay": 17, "total": 63, "grade": "C" },
+        "maths": { "trimasik": 18, "satrant": 20, "swadhyay": 16, "total": 54, "grade": "C" },
+        "hindi": { "trimasik": 18, "satrant": 17, "swadhyay": 16, "total": 51, "grade": "C" },
+        "english": { "trimasik": 26, "satrant": 26, "swadhyay": 15, "total": 67, "grade": "B" },
+        "science": { "trimasik": 16, "satrant": 22, "swadhyay": 15, "total": 53, "grade": "C" },
+        "socialScience": { "trimasik": 11, "satrant": 21, "swadhyay": 15, "total": 47, "grade": "D" },
+        "sanskrit": { "trimasik": 22, "satrant": 22, "swadhyay": 15, "total": 59, "grade": "C" }
+      },
+      "grandTotal": 394,
+      "percentage": 56.3,
+      "overallGrade": "C",
+      "rank": 21
+    },
+    {
+      "rollNo": 15,
+      "name": "કિસ્મતબા વિક્રમસિંહ ચૌહાણ",
+      "grNumber": "2773",
+      "dob": "2014-08-04",
+      "gender": "કન્યા",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 25, "satrant": 31, "swadhyay": 17, "total": 73, "grade": "B" },
+        "maths": { "trimasik": 15, "satrant": 23, "swadhyay": 16, "total": 54, "grade": "C" },
+        "hindi": { "trimasik": 23, "satrant": 22, "swadhyay": 16, "total": 61, "grade": "C" },
+        "english": { "trimasik": 34, "satrant": 29, "swadhyay": 16, "total": 79, "grade": "B" },
+        "science": { "trimasik": 28, "satrant": 30, "swadhyay": 16, "total": 74, "grade": "B" },
+        "socialScience": { "trimasik": 26, "satrant": 30, "swadhyay": 16, "total": 72, "grade": "B" },
+        "sanskrit": { "trimasik": 32, "satrant": 29, "swadhyay": 16, "total": 77, "grade": "B" }
+      },
+      "grandTotal": 490,
+      "percentage": 70.0,
+      "overallGrade": "B",
+      "rank": 4
+    },
+    {
+      "rollNo": 16,
+      "name": "ક્રિષ્ણાબેન ચેતનસિંહ ચૌહાણ",
+      "grNumber": "2764",
+      "dob": "2015-02-02",
+      "gender": "કન્યા",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 27, "satrant": 31, "swadhyay": 16, "total": 74, "grade": "B" },
+        "maths": { "trimasik": 9, "satrant": 28, "swadhyay": 15, "total": 52, "grade": "C" },
+        "hindi": { "trimasik": 19, "satrant": 22, "swadhyay": 17, "total": 58, "grade": "C" },
+        "english": { "trimasik": 30, "satrant": 30, "swadhyay": 15, "total": 75, "grade": "B" },
+        "science": { "trimasik": 20, "satrant": 33, "swadhyay": 13, "total": 66, "grade": "B" },
+        "socialScience": { "trimasik": 30, "satrant": 25, "swadhyay": 15, "total": 70, "grade": "B" },
+        "sanskrit": { "trimasik": 34, "satrant": 28, "swadhyay": 15, "total": 77, "grade": "B" }
+      },
+      "grandTotal": 472,
+      "percentage": 67.4,
+      "overallGrade": "B",
+      "rank": 10
+    },
+    {
+      "rollNo": 17,
+      "name": "જનકબેન વનરાજસિંહ ચૌહાણ",
+      "grNumber": "2767",
+      "dob": "2015-02-15",
+      "gender": "કન્યા",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 20, "satrant": 29, "swadhyay": 17, "total": 66, "grade": "B" },
+        "maths": { "trimasik": 13, "satrant": 27, "swadhyay": 16, "total": 56, "grade": "C" },
+        "hindi": { "trimasik": 23, "satrant": 22, "swadhyay": 16, "total": 61, "grade": "C" },
+        "english": { "trimasik": 30, "satrant": 26, "swadhyay": 16, "total": 72, "grade": "B" },
+        "science": { "trimasik": 14, "satrant": 30, "swadhyay": 16, "total": 60, "grade": "C" },
+        "socialScience": { "trimasik": 22, "satrant": 35, "swadhyay": 16, "total": 73, "grade": "B" },
+        "sanskrit": { "trimasik": 22, "satrant": 30, "swadhyay": 16, "total": 68, "grade": "B" }
+      },
+      "grandTotal": 456,
+      "percentage": 65.1,
+      "overallGrade": "B",
+      "rank": 12
+    },
+    {
+      "rollNo": 18,
+      "name": "તન્વીબેન ચેતનસિંહ ચૌહાણ",
+      "grNumber": "2776",
+      "dob": "2014-12-12",
+      "gender": "કન્યા",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 27, "satrant": 32, "swadhyay": 15, "total": 74, "grade": "B" },
+        "maths": { "trimasik": 19, "satrant": 26, "swadhyay": 15, "total": 60, "grade": "C" },
+        "hindi": { "trimasik": 27, "satrant": 24, "swadhyay": 15, "total": 66, "grade": "B" },
+        "english": { "trimasik": 28, "satrant": 24, "swadhyay": 15, "total": 67, "grade": "B" },
+        "science": { "trimasik": 26, "satrant": 33, "swadhyay": 15, "total": 74, "grade": "B" },
+        "socialScience": { "trimasik": 32, "satrant": 36, "swadhyay": 15, "total": 83, "grade": "A" },
+        "sanskrit": { "trimasik": 26, "satrant": 31, "swadhyay": 15, "total": 72, "grade": "B" }
+      },
+      "grandTotal": 496,
+      "percentage": 70.9,
+      "overallGrade": "B",
+      "rank": 2
+    },
+    {
+      "rollNo": 19,
+      "name": "નિમીષાબેન પ્રવિણસિંહ ચૌહાણ",
+      "grNumber": "2772",
+      "dob": "2015-04-10",
+      "gender": "કન્યા",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 20, "satrant": 27, "swadhyay": 17, "total": 64, "grade": "C" },
+        "maths": { "trimasik": 19, "satrant": 19, "swadhyay": 16, "total": 54, "grade": "C" },
+        "hindi": { "trimasik": 23, "satrant": 14, "swadhyay": 16, "total": 53, "grade": "C" },
+        "english": { "trimasik": 31, "satrant": 25, "swadhyay": 16, "total": 72, "grade": "B" },
+        "science": { "trimasik": 19, "satrant": 25, "swadhyay": 16, "total": 60, "grade": "C" },
+        "socialScience": { "trimasik": 16, "satrant": 22, "swadhyay": 16, "total": 54, "grade": "C" },
+        "sanskrit": { "trimasik": 25, "satrant": 23, "swadhyay": 16, "total": 64, "grade": "C" }
+      },
+      "grandTotal": 421,
+      "percentage": 60.1,
+      "overallGrade": "C",
+      "rank": 15
+    },
+    {
+      "rollNo": 20,
+      "name": "પલકબેન નરેશસિંહ ચૌહાણ",
+      "grNumber": "2766",
+      "dob": "2015-06-01",
+      "gender": "કન્યા",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 27, "satrant": 22, "swadhyay": 15, "total": 64, "grade": "C" },
+        "maths": { "trimasik": 16, "satrant": 22, "swadhyay": 15, "total": 53, "grade": "C" },
+        "hindi": { "trimasik": 15, "satrant": 13, "swadhyay": 17, "total": 45, "grade": "D" },
+        "english": { "trimasik": 21, "satrant": 28, "swadhyay": 15, "total": 64, "grade": "C" },
+        "science": { "trimasik": 15, "satrant": 23, "swadhyay": 17, "total": 55, "grade": "C" },
+        "socialScience": { "trimasik": 25, "satrant": 27, "swadhyay": 17, "total": 69, "grade": "B" },
+        "sanskrit": { "trimasik": 29, "satrant": 25, "swadhyay": 17, "total": 71, "grade": "B" }
+      },
+      "grandTotal": 421,
+      "percentage": 60.1,
+      "overallGrade": "C",
+      "rank": 16
+    },
+    {
+      "rollNo": 21,
+      "name": "પૂનમબેન ગજેન્દ્રસિંહ ચૌહાણ",
+      "grNumber": "2777",
+      "dob": "2014-12-18",
+      "gender": "કન્યા",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 28, "satrant": 29, "swadhyay": 17, "total": 74, "grade": "B" },
+        "maths": { "trimasik": 17, "satrant": 32, "swadhyay": 17, "total": 66, "grade": "B" },
+        "hindi": { "trimasik": 23, "satrant": 22, "swadhyay": 17, "total": 62, "grade": "C" },
+        "english": { "trimasik": 23, "satrant": 21, "swadhyay": 17, "total": 61, "grade": "C" },
+        "science": { "trimasik": 27, "satrant": 30, "swadhyay": 14, "total": 71, "grade": "B" },
+        "socialScience": { "trimasik": 23, "satrant": 32, "swadhyay": 15, "total": 70, "grade": "B" },
+        "sanskrit": { "trimasik": 29, "satrant": 26, "swadhyay": 17, "total": 72, "grade": "B" }
+      },
+      "grandTotal": 476,
+      "percentage": 68.0,
+      "overallGrade": "B",
+      "rank": 7
+    },
+    {
+      "rollNo": 22,
+      "name": "રિધ્ધિબેન વિક્રમસિંહ ચૌહાણ",
+      "grNumber": "2774",
+      "dob": "2015-04-06",
+      "gender": "કન્યા",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 29, "satrant": 26, "swadhyay": 16, "total": 71, "grade": "B" },
+        "maths": { "trimasik": 20, "satrant": 21, "swadhyay": 16, "total": 57, "grade": "C" },
+        "hindi": { "trimasik": 27, "satrant": 25, "swadhyay": 16, "total": 68, "grade": "B" },
+        "english": { "trimasik": 26, "satrant": 26, "swadhyay": 16, "total": 68, "grade": "B" },
+        "science": { "trimasik": 28, "satrant": 29, "swadhyay": 16, "total": 73, "grade": "B" },
+        "socialScience": { "trimasik": 27, "satrant": 32, "swadhyay": 16, "total": 75, "grade": "B" },
+        "sanskrit": { "trimasik": 23, "satrant": 25, "swadhyay": 16, "total": 64, "grade": "C" }
+      },
+      "grandTotal": 476,
+      "percentage": 68.0,
+      "overallGrade": "B",
+      "rank": 8
+    },
+    {
+      "rollNo": 23,
+      "name": "સિધ્ધીબેન રમણસિંહ ચૌહાણ",
+      "grNumber": "2788",
+      "dob": "2015-04-27",
+      "gender": "કન્યા",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 21, "satrant": 27, "swadhyay": 17, "total": 65, "grade": "B" },
+        "maths": { "trimasik": 17, "satrant": 31, "swadhyay": 17, "total": 65, "grade": "B" },
+        "hindi": { "trimasik": 18, "satrant": 17, "swadhyay": 17, "total": 52, "grade": "C" },
+        "english": { "trimasik": 26, "satrant": 15, "swadhyay": 17, "total": 58, "grade": "C" },
+        "science": { "trimasik": 26, "satrant": 18, "swadhyay": 17, "total": 61, "grade": "C" },
+        "socialScience": { "trimasik": 22, "satrant": 29, "swadhyay": 17, "total": 68, "grade": "B" },
+        "sanskrit": { "trimasik": 18, "satrant": 24, "swadhyay": 17, "total": 59, "grade": "C" }
+      },
+      "grandTotal": 428,
+      "percentage": 61.1,
+      "overallGrade": "C",
+      "rank": 13
+    },
+    {
+      "rollNo": 24,
+      "name": "સંધ્યાબેન કાળુસિંહ ચૌહાણ",
+      "grNumber": "2911",
+      "dob": "2015-05-21",
+      "gender": "કન્યા",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 15, "satrant": 20, "swadhyay": 17, "total": 52, "grade": "C" },
+        "maths": { "trimasik": 15, "satrant": 10, "swadhyay": 16, "total": 41, "grade": "D" },
+        "hindi": { "trimasik": 16, "satrant": 9, "swadhyay": 16, "total": 41, "grade": "D" },
+        "english": { "trimasik": 20, "satrant": 14, "swadhyay": 16, "total": 50, "grade": "C" },
+        "science": { "trimasik": 15, "satrant": 8, "swadhyay": 16, "total": 39, "grade": "D" },
+        "socialScience": { "trimasik": 18, "satrant": 18, "swadhyay": 16, "total": 52, "grade": "C" },
+        "sanskrit": { "trimasik": 7, "satrant": 22, "swadhyay": 17, "total": 46, "grade": "D" }
+      },
+      "grandTotal": 321,
+      "percentage": 45.9,
+      "overallGrade": "D",
+      "rank": 24
+    },
+    {
+      "rollNo": 25,
+      "name": "ગીતાંજલિ જીગ્નેશસિંહ પરમાર",
+      "grNumber": "2769",
+      "dob": "2015-01-23",
+      "gender": "કન્યા",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 17, "satrant": 27, "swadhyay": 16, "total": 60, "grade": "C" },
+        "maths": { "trimasik": 19, "satrant": 27, "swadhyay": 16, "total": 62, "grade": "C" },
+        "hindi": { "trimasik": 16, "satrant": 11, "swadhyay": 16, "total": 43, "grade": "D" },
+        "english": { "trimasik": 38, "satrant": 27, "swadhyay": 14, "total": 79, "grade": "B" },
+        "science": { "trimasik": 22, "satrant": 19, "swadhyay": 14, "total": 55, "grade": "C" },
+        "socialScience": { "trimasik": 17, "satrant": 24, "swadhyay": 15, "total": 56, "grade": "C" },
+        "sanskrit": { "trimasik": 20, "satrant": 21, "swadhyay": 16, "total": 57, "grade": "C" }
+      },
+      "grandTotal": 412,
+      "percentage": 58.9,
+      "overallGrade": "C",
+      "rank": 18
+    },
+    {
+      "rollNo": 26,
+      "name": "તમન્નાબેન રાહુલસિંહ પરમાર",
+      "grNumber": "3010",
+      "dob": "2014-08-04",
+      "gender": "કન્યા",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 27, "satrant": 29, "swadhyay": 17, "total": 73, "grade": "B" },
+        "maths": { "trimasik": 24, "satrant": 26, "swadhyay": 17, "total": 67, "grade": "B" },
+        "hindi": { "trimasik": 20, "satrant": 23, "swadhyay": 17, "total": 60, "grade": "C" },
+        "english": { "trimasik": 25, "satrant": 25, "swadhyay": 17, "total": 67, "grade": "B" },
+        "science": { "trimasik": 33, "satrant": 26, "swadhyay": 17, "total": 76, "grade": "B" },
+        "socialScience": { "trimasik": 33, "satrant": 27, "swadhyay": 17, "total": 77, "grade": "B" },
+        "sanskrit": { "trimasik": 33, "satrant": 23, "swadhyay": 1, "total": 57, "grade": "C" }
+      },
+      "grandTotal": 477,
+      "percentage": 68.1,
+      "overallGrade": "B",
+      "rank": 6
+    },
+    {
+      "rollNo": 27,
+      "name": "વિરલબેન વિષ્ણુસિંહ પરમાર",
+      "grNumber": "2768",
+      "dob": "2014-10-11",
+      "gender": "કન્યા",
+      "category": "બક્ષીપંચ",
+      "marks": {
+        "gujarati": { "trimasik": 29, "satrant": 29, "swadhyay": 16, "total": 74, "grade": "B" },
+        "maths": { "trimasik": 27, "satrant": 33, "swadhyay": 15, "total": 75, "grade": "B" },
+        "hindi": { "trimasik": 23, "satrant": 18, "swadhyay": 16, "total": 57, "grade": "C" },
+        "english": { "trimasik": 24, "satrant": 21, "swadhyay": 15, "total": 60, "grade": "C" },
+        "science": { "trimasik": 29, "satrant": 31, "swadhyay": 14, "total": 74, "grade": "B" },
+        "socialScience": { "trimasik": 35, "satrant": 34, "swadhyay": 14, "total": 83, "grade": "A" },
+        "sanskrit": { "trimasik": 31, "satrant": 23, "swadhyay": 14, "total": 68, "grade": "B" }
+      },
+      "grandTotal": 491,
+      "percentage": 70.1,
+      "overallGrade": "B",
+      "rank": 3
+    },
+    {
+      "rollNo": 28,
+      "name": "નિશાબેન કમલેશભાઈ નાયક",
+      "grNumber": "3012",
+      "dob": "2014-10-12",
+      "gender": "કન્યા",
+      "category": "અનુ.જ.જાતિ",
+      "marks": {
+        "gujarati": { "trimasik": 29, "satrant": 21, "swadhyay": 17, "total": 67, "grade": "B" },
+        "maths": { "trimasik": 19, "satrant": 17, "swadhyay": 17, "total": 53, "grade": "C" },
+        "hindi": { "trimasik": 14, "satrant": 12, "swadhyay": 17, "total": 43, "grade": "D" },
+        "english": { "trimasik": 25, "satrant": 27, "swadhyay": 17, "total": 69, "grade": "B" },
+        "science": { "trimasik": 36, "satrant": 24, "swadhyay": 17, "total": 77, "grade": "B" },
+        "socialScience": { "trimasik": 19, "satrant": 18, "swadhyay": 16, "total": 53, "grade": "C" },
+        "sanskrit": { "trimasik": 20, "satrant": 21, "swadhyay": 16, "total": 57, "grade": "C" }
+      },
+      "grandTotal": 419,
+      "percentage": 59.9,
+      "overallGrade": "C",
+      "rank": 17
+    },
+    {
+      "rollNo": 29,
+      "name": "કિંજલબેન રણજીતભાઈ નાયક",
+      "grNumber": "3013",
+      "dob": "2014-01-01",
+      "gender": "કન્યા",
+      "category": "અનુ.જ.જાતિ",
+      "marks": {
+        "gujarati": { "trimasik": 15, "satrant": 27, "swadhyay": 16, "total": 58, "grade": "C" },
+        "maths": { "trimasik": 18, "satrant": 14, "swadhyay": 16, "total": 48, "grade": "D" },
+        "hindi": { "trimasik": 14, "satrant": 7, "swadhyay": 16, "total": 37, "grade": "D" },
+        "english": { "trimasik": 11, "satrant": 14, "swadhyay": 16, "total": 41, "grade": "D" },
+        "science": { "trimasik": 24, "satrant": 16, "swadhyay": 15, "total": 55, "grade": "C" },
+        "socialScience": { "trimasik": 12, "satrant": 10, "swadhyay": 15, "total": 37, "grade": "D" },
+        "sanskrit": { "trimasik": 17, "satrant": 23, "swadhyay": 15, "total": 55, "grade": "C" }
+      },
+      "grandTotal": 331,
+      "percentage": 47.3,
+      "overallGrade": "D",
+      "rank": 23
+    },
+    {
+      "rollNo": 30,
+      "name": "વેદાનગી સતિષકુમાર સતિશભાઈ",
+      "grNumber": "3050",
+      "dob": "2015-01-13",
+      "gender": "કન્યા",
+      "category": "અનુ.જાતિ",
+      "marks": {
+        "gujarati": { "trimasik": 33, "satrant": 34, "swadhyay": 18, "total": 85, "grade": "A" },
+        "maths": { "trimasik": 34, "satrant": 38, "swadhyay": 17, "total": 89, "grade": "A" },
+        "hindi": { "trimasik": 33, "satrant": 24, "swadhyay": 18, "total": 75, "grade": "B" },
+        "english": { "trimasik": 36, "satrant": 36, "swadhyay": 16, "total": 88, "grade": "A" },
+        "science": { "trimasik": 29, "satrant": 36, "swadhyay": 18, "total": 83, "grade": "A" },
+        "socialScience": { "trimasik": 28, "satrant": 30, "swadhyay": 17, "total": 75, "grade": "B" },
+        "sanskrit": { "trimasik": 36, "satrant": 32, "swadhyay": 17, "total": 85, "grade": "A" }
+      },
+      "grandTotal": 580,
+      "percentage": 82.9,
+      "overallGrade": "A",
+      "rank": 1
+    }
+  ],
+  "categorySummary": [
+    { "category": "અનુ.જાતિ", "boys": 0, "girls": 1, "A": { "boys": 0, "girls": 1, "total": 1 }, "B": { "boys": 0, "girls": 0, "total": 0 }, "C": { "boys": 0, "girls": 0, "total": 0 }, "D": { "boys": 0, "girls": 0, "total": 0 }, "E": { "boys": 0, "girls": 0, "total": 0 } },
+    { "category": "અનુ.જ.જાતિ", "boys": 1, "girls": 2, "A": { "boys": 0, "girls": 0, "total": 0 }, "B": { "boys": 0, "girls": 0, "total": 0 }, "C": { "boys": 0, "girls": 1, "total": 1 }, "D": { "boys": 1, "girls": 1, "total": 2 }, "E": { "boys": 0, "girls": 0, "total": 0 } },
+    { "category": "બક્ષીપંચ", "boys": 12, "girls": 14, "A": { "boys": 0, "girls": 0, "total": 0 }, "B": { "boys": 3, "girls": 8, "total": 11 }, "C": { "boys": 3, "girls": 5, "total": 8 }, "D": { "boys": 5, "girls": 1, "total": 6 }, "E": { "boys": 1, "girls": 0, "total": 1 } },
+    { "category": "અન્ય", "boys": 0, "girls": 0, "A": { "boys": 0, "girls": 0, "total": 0 }, "B": { "boys": 0, "girls": 0, "total": 0 }, "C": { "boys": 0, "girls": 0, "total": 0 }, "D": { "boys": 0, "girls": 0, "total": 0 }, "E": { "boys": 0, "girls": 0, "total": 0 } },
+    { "category": "કુલ", "boys": 13, "girls": 17, "A": { "boys": 0, "girls": 1, "total": 1 }, "B": { "boys": 3, "girls": 8, "total": 11 }, "C": { "boys": 3, "girls": 6, "total": 9 }, "D": { "boys": 6, "girls": 2, "total": 8 }, "E": { "boys": 1, "girls": 0, "total": 1 } }
+  ]
+}

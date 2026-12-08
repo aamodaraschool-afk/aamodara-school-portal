@@ -13,6 +13,7 @@ import {
   ChevronLeft,
   ChevronRight,
   CalendarDays,
+  FileBarChart,
 } from "lucide-react";
 
 const navItems = [
@@ -21,6 +22,7 @@ const navItems = [
   { href: "/students", label: "GR & Students", icon: GraduationCap },
   { href: "/teachers", label: "Faculty Directory", icon: Users },
   { href: "/exams", label: "Kasoti & Marks", icon: BookOpen },
+  { href: "/results", label: "Results (Patrak-C)", icon: FileBarChart },
   { href: "/dainik-aayojan", label: "Dainik Aayojan", icon: CalendarDays },
   { href: "/reports", label: "Reports & Certs", icon: Printer },
 ];
