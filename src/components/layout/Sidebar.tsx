@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import {
-  LayoutDashboard,
+  House as Home,
   ClipboardList,
   GraduationCap,
   Users,
@@ -17,13 +17,13 @@ import {
 } from "lucide-react";
 
 const navItems = [
-  { href: "/", label: "Dashboard", icon: LayoutDashboard },
-  { href: "/attendance", label: "Attendance Register", icon: ClipboardList },
-  { href: "/students", label: "GR & Students", icon: GraduationCap },
-  { href: "/teachers", label: "Faculty Directory", icon: Users },
-  { href: "/exams", label: "Kasoti & Marks", icon: BookOpen },
-  { href: "/results", label: "Results (Patrak-C)", icon: FileBarChart },
+  { href: "/", label: "Home / Dashboard", icon: Home },
   { href: "/dainik-aayojan", label: "Dainik Aayojan", icon: CalendarDays },
+  { href: "/results", label: "Results (Patrak-C)", icon: FileBarChart },
+  { href: "/students", label: "Students & GR", icon: GraduationCap },
+  { href: "/attendance", label: "Daily Attendance", icon: ClipboardList },
+  { href: "/exams", label: "Exams & Kasoti", icon: BookOpen },
+  { href: "/teachers", label: "Faculty & Staff", icon: Users },
   { href: "/reports", label: "Reports & Certs", icon: Printer },
 ];
 
@@ -52,7 +52,10 @@ export default function Sidebar() {
 
       <nav className="flex-1 py-4 space-y-1">
         {navItems.map((item) => {
-          const isActive = pathname === item.href;
+          const isActive =
+            item.href === "/"
+              ? pathname === "/"
+              : pathname === item.href || pathname.startsWith(`${item.href}/`);
           return (
             <Link
               key={item.href}

@@ -242,8 +242,8 @@ export default function DainikAayojanPage() {
       <div className="print:hidden">
         <AppHeader onPrint={handlePrint} />
 
-        <div className="px-3 pb-28 pt-3 md:px-4 md:pb-8 md:pt-4">
-          <DesktopTabBar tab={tab} onChange={setTab} />
+        <div className="px-3 pb-4 pt-3 md:px-4 md:pb-8 md:pt-4">
+          <SectionTabs tab={tab} onChange={setTab} />
 
           {tab === "today" && (
             <TodayView
@@ -267,8 +267,6 @@ export default function DainikAayojanPage() {
             <span className="font-bold text-slate-500">ANU Education</span> • Shailendrasinh Rathod
           </footer>
         </div>
-
-        <BottomTabBar tab={tab} onChange={setTab} />
       </div>
 
       <PrintSheet dayNumber={dayNumber} taughtDates={taughtDates} />
@@ -278,7 +276,7 @@ export default function DainikAayojanPage() {
 
 function AppHeader({ onPrint }: { onPrint: () => void }) {
   return (
-    <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <header className="z-30 border-b border-slate-200 bg-white/95 backdrop-blur md:sticky md:top-0">
       <div className="flex items-center justify-between gap-3 px-3 py-3 md:px-4">
         <div className="min-w-0">
           <p className="truncate text-[11px] font-bold uppercase tracking-wide text-emerald-700">
@@ -305,44 +303,7 @@ function AppHeader({ onPrint }: { onPrint: () => void }) {
   );
 }
 
-function BottomTabBar({
-  tab,
-  onChange,
-}: {
-  tab: TabId;
-  onChange: (next: TabId) => void;
-}) {
-  return (
-    <nav
-      aria-label="Primary"
-      className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden"
-    >
-      <div className="grid grid-cols-3">
-        {TABS.map(({ id, label, icon: Icon }) => {
-          const active = tab === id;
-          return (
-            <button
-              key={id}
-              type="button"
-              onClick={() => onChange(id)}
-              aria-current={active ? "page" : undefined}
-              className={`flex min-h-[56px] flex-col items-center justify-center gap-1 px-1 py-2 text-[11px] font-bold leading-tight transition-colors ${
-                active
-                  ? "bg-emerald-50 text-emerald-700"
-                  : "text-slate-400 hover:text-slate-600"
-              }`}
-            >
-              <Icon size={20} strokeWidth={active ? 2.4 : 2} />
-              <span className="text-center">{label}</span>
-            </button>
-          );
-        })}
-      </div>
-    </nav>
-  );
-}
-
-function DesktopTabBar({
+function SectionTabs({
   tab,
   onChange,
 }: {
@@ -353,7 +314,7 @@ function DesktopTabBar({
     <div
       role="tablist"
       aria-label="Sections"
-      className="mb-3 hidden rounded-2xl border border-slate-200 bg-white p-1.5 shadow-sm md:grid md:grid-cols-3"
+      className="mb-3 grid grid-cols-3 gap-1 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-sm"
     >
       {TABS.map(({ id, label, icon: Icon }) => {
         const active = tab === id;
@@ -364,14 +325,14 @@ function DesktopTabBar({
             role="tab"
             aria-selected={active}
             onClick={() => onChange(id)}
-            className={`flex min-h-[48px] items-center justify-center gap-2 rounded-xl px-3 text-sm font-bold transition-colors ${
+            className={`flex min-h-[48px] items-center justify-center gap-1.5 rounded-xl px-2 text-xs font-bold transition-colors sm:text-sm ${
               active
                 ? "bg-slate-900 text-white"
                 : "text-slate-500 hover:bg-slate-50 hover:text-slate-700"
             }`}
           >
             <Icon size={17} />
-            {label}
+            <span className="truncate">{label}</span>
           </button>
         );
       })}

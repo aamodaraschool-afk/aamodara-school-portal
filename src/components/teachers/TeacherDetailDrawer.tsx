@@ -241,13 +241,13 @@ export default function TeacherDetailDrawer({
                   </div>
                   <div>
                     <p className="text-2xl font-bold text-blue-600">
-                      {classStudents.filter((s) => s.gender === "M").length}
+                      {classStudents.filter((s) => s.gender === "Male").length}
                     </p>
                     <p className="text-xs text-slate-500">Boys</p>
                   </div>
                   <div>
                     <p className="text-2xl font-bold text-pink-600">
-                      {classStudents.filter((s) => s.gender === "F").length}
+                      {classStudents.filter((s) => s.gender === "Female").length}
                     </p>
                     <p className="text-xs text-slate-500">Girls</p>
                   </div>

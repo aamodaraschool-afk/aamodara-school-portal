@@ -4,6 +4,10 @@ body {
   font-family: "Nirmala UI", "Noto Sans Gujarati", Arial, Helvetica, sans-serif;
 }
 
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
 @media print {
   @page {
     size: A4 landscape;

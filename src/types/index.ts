@@ -1,4 +1,9 @@
-export type { Student } from "@/lib/schemas/student";
+export type {
+  Student,
+  Gender,
+  StudentCategory,
+  StudentStatus,
+} from "@/lib/mockData";
 export type {
   Teacher,
   Designation,

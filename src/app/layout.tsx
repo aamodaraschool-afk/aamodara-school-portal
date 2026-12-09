@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import Sidebar from "@/components/layout/Sidebar";
 import Header from "@/components/layout/Header";
+import MobileNav from "@/components/layout/MobileNav";
 import ServiceWorkerRegister from "@/components/ServiceWorkerRegister";
 
 export const metadata: Metadata = {
@@ -42,11 +43,14 @@ export default function RootLayout({
     <html lang="en">
       <body className="bg-slate-50 text-slate-900 antialiased">
         <ServiceWorkerRegister />
+        <MobileNav />
         <div className="flex min-h-screen">
           <Sidebar />
-          <div className="flex flex-col flex-1">
+          <div className="flex min-w-0 flex-1 flex-col">
             <Header />
-            <main className="flex-1 p-3 md:p-6 print:p-0">{children}</main>
+            <main className="flex-1 p-3 pb-24 md:p-6 md:pb-8 print:p-0 print:pb-0">
+              {children}
+            </main>
           </div>
         </div>
       </body>

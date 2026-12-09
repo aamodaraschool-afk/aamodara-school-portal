@@ -1,6 +1,7 @@
 "use client";
 
-import { Search } from "lucide-react";
+import { Search, House as Home } from "lucide-react";
+import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 
@@ -21,12 +22,27 @@ export default function Header() {
     <header className="hidden items-center justify-between px-6 py-3 bg-white border-b border-slate-200 shadow-sm md:flex print:hidden">
       <div>
         <h1 className="text-lg font-bold text-slate-800">
-          Aamodara Primary School
+          શ્રી આમોદરા પ્રાથમિક શાળા
         </h1>
-        <p className="text-xs text-slate-500">{dateStr} — Academic Year 2026-27</p>
+        <p className="text-xs text-slate-500">
+          Aamodara Primary School — {dateStr} • Academic Year 2026-27
+        </p>
       </div>
 
       <div className="flex items-center gap-3">
+        <Link
+          href="/"
+          aria-current={pathname === "/" ? "page" : undefined}
+          className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${
+            pathname === "/"
+              ? "bg-blue-600 text-white"
+              : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+          }`}
+        >
+          <Home size={16} />
+          Home
+        </Link>
+
         <div className="relative">
           <Search
             size={16}
